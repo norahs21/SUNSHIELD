@@ -10,7 +10,7 @@ All three find the labelled faults with a test F1 of about **0.98**.
 
 ---
 
-## How it works (in simple words)
+## How it works
 
 1. **Learn normal behaviour.** The model sees only the weather (irradiation, ambient temperature, module temperature)
    and predicts the AC power of the inverter. It is trained on normal readings only, so it learns what a healthy
