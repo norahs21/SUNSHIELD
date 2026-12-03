@@ -1,0 +1,12 @@
+# data and generated outputs (download the data from Kaggle; outputs are made by the notebooks)
+*.zip
+Plant_*_Generation_Data.csv
+Plant_*_Weather_Sensor_Data.csv
+step*_outputs/
+final_outputs/
+E6_injection_3_models/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

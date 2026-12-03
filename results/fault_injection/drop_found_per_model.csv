@@ -1,0 +1,4 @@
+,k (Notebook 4),drop found in 50 % of readings,drop found in 90 % of readings
+LSTM,5.0,28.5 %,39.7 %
+BiLSTM,5.0,27.5 %,39.5 %
+GRU,4.5,25.6 %,37.0 %

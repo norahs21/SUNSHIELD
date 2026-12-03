@@ -1,0 +1,4 @@
+Model,Layers,Window (readings),Parameters,"Test RMSE, normal readings (kW)","Test MAE, normal readings (kW)","Test RMSE, all readings (kW)",k,Test precision,Test recall,Test F1,Injected faults F1 (E6),Drop found in 50 % of readings (E6)
+LSTM,LSTM(64) → LSTM(32) → Dense(1),48,29857,48.4,32.7,207.5,5.0,0.9809,0.9756,0.9783,0.623,28.5 %
+BiLSTM,BiLSTM(64) → BiLSTM(32) → Dense(1),8,76097,50.3,34.3,203.9,5.0,0.9771,0.981,0.979,0.626,27.5 %
+GRU,GRU(64) → GRU(32) → Dense(1),64,22689,48.6,32.6,207.1,4.5,0.9733,0.9864,0.9798,0.643,25.6 %

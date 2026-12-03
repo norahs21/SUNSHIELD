@@ -1,0 +1,4 @@
+Evaluation,LSTM,BiLSTM,GRU
+(A) Injected faults only,0.623 ± 0.076,0.626 ± 0.076,0.643 ± 0.072
+(B) Rule-based + injected,0.927 ± 0.010,0.930 ± 0.010,0.933 ± 0.010
+(C) Clean data (Notebook 4),0.978 (no injection),0.979 (no injection),0.980 (no injection)
