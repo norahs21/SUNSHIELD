@@ -1,0 +1,10 @@
+Evaluation,Model,Precision,Recall,F1
+(A) Injected faults only,LSTM,0.866 ± 0.020,0.491 ± 0.092,0.623 ± 0.076
+(A) Injected faults only,BiLSTM,0.845 ± 0.022,0.502 ± 0.093,0.626 ± 0.076
+(A) Injected faults only,GRU,0.831 ± 0.024,0.528 ± 0.090,0.643 ± 0.072
+(B) Rule-based + injected,LSTM,0.983 ± 0.001,0.878 ± 0.019,0.927 ± 0.010
+(B) Rule-based + injected,BiLSTM,0.980 ± 0.001,0.884 ± 0.019,0.930 ± 0.010
+(B) Rule-based + injected,GRU,0.977 ± 0.001,0.894 ± 0.018,0.933 ± 0.010
+(C) Clean data (Notebook 4),LSTM,0.981,0.976,0.978
+(C) Clean data (Notebook 4),BiLSTM,0.977,0.981,0.979
+(C) Clean data (Notebook 4),GRU,0.973,0.986,0.980
