@@ -161,7 +161,7 @@ SUNSHIELD/
 ├── models/        lstm_model.keras · bilstm_model.keras · gru_model.keras
 └── results/
     ├── model_comparison.csv
-    └── fault_injection/   tables (CSV, Excel), plots, and plots/report (300-dpi figures of the report)
+    └── fault_injection/   tables (CSV, Excel) and plots
 ```
 
 ## How to run (Google Colab)
