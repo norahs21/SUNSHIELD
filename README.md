@@ -129,7 +129,7 @@ Precision, recall and F1 on the benchmark faults (test days, mean ± std of 10 s
 | BiLSTM | 0.845 ± 0.022 | 0.502 ± 0.093 | 0.626 ± 0.076 |
 | GRU | 0.831 ± 0.024 | 0.528 ± 0.090 | 0.643 ± 0.072 |
 
-![Recall for each size of the injected drop](results/fault_injection/plots/Figure19_recall_vs_drop_size.png)
+![Recall for each size of the injected drop](results/fault_injection/plots/7_recall_vs_drop_size.png)
 
 *Recall on injected faults for each drop size (test days, mean ± std of 10 seeds). The dashed line marks 50 % of
 the injected readings found.*
