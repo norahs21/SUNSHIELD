@@ -134,6 +134,12 @@ Precision, recall and F1 on the benchmark faults (test days, mean ± std of 10 s
 *Recall on injected faults for each drop size (test days, mean ± std of 10 seeds). The dashed line marks 50 % of
 the injected readings found.*
 
+Every injected reading of seed 42 (test days), with its original power, its value after injection, the prediction of
+the model and whether the model detected it, is in one Excel file per model:
+[`E6_injected_readings_LSTM.xlsx`](results/fault_injection/E6_injected_readings_LSTM.xlsx),
+[`E6_injected_readings_BiLSTM.xlsx`](results/fault_injection/E6_injected_readings_BiLSTM.xlsx),
+[`E6_injected_readings_GRU.xlsx`](results/fault_injection/E6_injected_readings_GRU.xlsx).
+
 ## Limitations
 
 - The dataset has no fault log, so the rule-based labels show that the power is far below what the irradiation
@@ -154,14 +160,14 @@ SUNSHIELD/
 │   ├── 1_data_preprocessing.ipynb        shared by the three models
 │   ├── 2_ground_truth.ipynb              rule-based labels, shared by the three models
 │   ├── LSTM/     3_lstm_training · 4_lstm_detection · 5_lstm_plots_final_files
-│   ├── BiLSTM/   3_bilstm_training · 4_bilstm_detection · 5_bilstm_plots_final_files · optional_bilstm_tuning
+│   ├── BiLSTM/   3_bilstm_training · 4_bilstm_detection · 5_bilstm_plots_final_files
 │   ├── GRU/      3_gru_training · 4_gru_detection · 5_gru_plots_final_files
 │   ├── experiments/      E4_per_plant_model · E5_single_feature
 │   └── fault_injection/  E6_fault_injection_3_models
 ├── models/        lstm_model.keras · bilstm_model.keras · gru_model.keras
 └── results/
     ├── model_comparison.csv
-    └── fault_injection/   tables (CSV, Excel) and plots
+    └── fault_injection/   tables (CSV, Excel), plots, and the injected readings of every model (Excel)
 ```
 
 ## How to run (Google Colab)
